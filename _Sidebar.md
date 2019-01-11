@@ -11,3 +11,4 @@
 - [日志](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/08-%E6%97%A5%E5%BF%97%E7%BB%9F%E8%AE%A1%E6%A8%A1%E5%9D%97)  
 - [商城](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/09-%E5%95%86%E5%9F%8E%E6%A8%A1%E5%9D%97)  
 - [其他](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/10-%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E)  
+- [ReactNative迁移手册](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/11-%E8%BF%81%E7%A7%BB%E6%89%8B%E5%86%8C)
