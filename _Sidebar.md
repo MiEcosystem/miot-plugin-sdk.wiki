@@ -1,3 +1,7 @@
+## Home
+* [Home](https://github.com/MiEcosystem/miot-plugin-sdk/wiki)
+* [其他问题](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/32-%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E)
+* [常见问题](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/33-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 ## API文档
 * [Account](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/02-%E8%B4%A6%E6%88%B7%E6%A8%A1%E5%9D%97)
 * [Bluetooth](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/03-%E8%93%9D%E7%89%99%E6%A8%A1%E5%9D%97)
