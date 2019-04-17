@@ -17,7 +17,7 @@
 	* [Scene](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/15-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_%E5%9C%BA%E6%99%AF%E6%A8%A1%E5%9D%97)
 	* [Security](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/16-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_%E5%AE%89%E5%85%A8%E6%A8%A1%E5%9D%97)
 	* [Smarthome](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/18-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_%E6%99%BA%E8%83%BD%E5%AE%B6%E5%BA%AD%E6%A8%A1%E5%9D%97)
-	* [MIOTSpec](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/17-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_MIOT-Spec)
+	* [MIOTSpec](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/17-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_MIOT_Spec)
 	* [Storage](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/19-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_%E4%BA%91%E7%AB%AF%E9%85%8D%E7%BD%AE)
 * [Resource](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/14-%E7%B3%BB%E7%BB%9F%E8%B5%84%E6%BA%90)
 * UI
