@@ -31,8 +31,9 @@
 	* [TitleBar](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/29-ui_TitleBar)
 	* [TitleBarBlack](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/30-ui_TitleBarBlack)
 	* [TitleBarWhite](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/31-ui_TitleBarWhite)
-* 
-
+	* [ListItem](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/22-ListItem)
+	* [CommonSetting](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/23-CommonSetting)
+	
 ## 迁移文档
 ### iOS 旧版本迁移
 * [概述](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-%E7%B1%B3%E5%AE%B6%E6%89%A9%E5%B1%95%E7%A8%8B%E5%BA%8F%E8%BF%81%E7%A7%BB%E6%A6%82%E8%BF%B0)  
