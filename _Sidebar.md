@@ -21,16 +21,8 @@
 	* [Storage](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/19-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_%E4%BA%91%E7%AB%AF%E9%85%8D%E7%BD%AE)
 * [Resource](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/14-%E7%B3%BB%E7%BB%9F%E8%B5%84%E6%BA%90)
 * UI
-	* [AMapView](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/20-ui_AmapView)
-	* [InputDialog](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/22-ui_InputDialog)
-	* [LoadingDialog](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/23-ui_LoadingDialog)
-	* [MessageDialog](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/25-ui_MessageDialog)
-	* [MultiChoseDialog](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/26-ui_MultiChoseDialog)
-	* [ProgressDialog](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/27-ui_ProgressDialog)
-	* [SingleChoseDialog](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/28-ui_SingleChoseDialog)
-	* [TitleBar](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/29-ui_TitleBar)
-	* [TitleBarBlack](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/30-ui_TitleBarBlack)
-	* [TitleBarWhite](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/31-ui_TitleBarWhite)
+	* [AMapView](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/20-%E5%9C%B0%E5%9B%BE%E7%BB%84%E4%BB%B6)
+	* [常用UI组件](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/21-%E5%B8%B8%E7%94%A8UI%E7%BB%84%E4%BB%B6)
 	* [ListItem](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/22-ListItem)
 	* [CommonSetting](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/23-CommonSetting)
 	
