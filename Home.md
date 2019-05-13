@@ -1,8 +1,4 @@
 # 米家扩展程序开发概述
-### API
-
-[API DOC](https://miecosystem.github.io/miot-plugin-sdk) 
-
 ### 概要
 
 此项目为方便智能硬件接入小米米家 App（ iOS & Android 版本）。基于此方案，智能硬件厂商需要开发自己的米家扩展程序，用户使用米家 App 连接硬件之后，会自动下载、使用扩展程序，获得与设备交互的能力与 UI。米家客户端的扩展程序基于 [React Native](https://facebook.github.io/react-native/) 框架实现，可以实时动态更新，同时最大限度保留了原生 App 的体验。
