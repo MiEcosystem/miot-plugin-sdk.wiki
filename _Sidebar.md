@@ -12,6 +12,7 @@
 	* [File](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/10-%E5%8E%9F%E7%94%9F_%E6%96%87%E4%BB%B6%E6%A8%A1%E5%9D%97)
 	* [Locale](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/11-%E5%8E%9F%E7%94%9F_%E6%9C%AC%E5%9C%B0%E5%8C%96%E6%A8%A1%E5%9D%97)
 	* [Storage](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/12-%E5%8E%9F%E7%94%9F_%E6%9C%AC%E5%9C%B0%E5%AD%98%E5%82%A8%E6%A8%A1%E5%9D%97)
+	* [UI](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/13-%E5%8E%9F%E7%94%9F_%E9%A1%B5%E9%9D%A2%E5%AF%BC%E8%88%AA%E6%A8%A1%E5%9D%97)
 * [Package](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/06-%E6%8F%92%E4%BB%B6%E5%AF%BC%E8%88%AA%E6%A8%A1%E5%9D%97)
 * [Service](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/07-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1%E6%A8%A1%E5%9D%97)
 	* [Scene](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/15-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1_%E5%9C%BA%E6%99%AF%E6%A8%A1%E5%9D%97)
