@@ -6,6 +6,7 @@
 ## API文档
 * [Account](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/04-账户模块)
 * [Bluetooth](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/05-蓝牙模块)
+	* [ClassicBluetooth](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/26-经典蓝牙模块)
 * [Device](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/06-插件设备模块)
 * [Host](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/07-原生模块)
 	* [Audio](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/010-原生_音频模块)
