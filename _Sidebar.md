@@ -37,6 +37,8 @@
 	* [地图服务(AMapView)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/04-地图组件)
 
 ## 迁移文档
+### RN版本升级54-61
+* [升级指南](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/RN61%E5%BC%80%E5%8F%91%E8%80%85%E5%8D%87%E7%BA%A7%E6%8C%87%E5%8D%97)
 ### iOS 旧版本迁移
 * [概述](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-%E7%B1%B3%E5%AE%B6%E6%89%A9%E5%B1%95%E7%A8%8B%E5%BA%8F%E8%BF%81%E7%A7%BB%E6%A6%82%E8%BF%B0)  
 * [配置与调试](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/02-%E9%85%8D%E7%BD%AE%E4%B8%8E%E8%B0%83%E8%AF%95)  
