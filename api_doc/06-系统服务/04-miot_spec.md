@@ -5,6 +5,7 @@
 该模块提供的能力大致如下:
 1、获取设备的Spec信息  2、获取或修改设备的属性值  3、请求调用设备的方法
 
+**Export**: public  
 **Doc_name**: miot_spec  
 **Doc_index**: 4  
 **Doc_directory**: service  
@@ -19,21 +20,21 @@ Service.spec.getSpecString(xxx).then(res => {
 ```
 
 * [miot/service/spec](#module_miot/service/spec)
-    * [.getPropertiesValue(params)](#module_miot/service/spec.getPropertiesValue) ⇒ <code>Promise.&lt;JSON&gt;</code>
-    * [.setPropertiesValue(params)](#module_miot/service/spec.setPropertiesValue) ⇒ <code>Promise.&lt;JSON&gt;</code>
-    * [.doAction(params)](#module_miot/service/spec.doAction) ⇒ <code>Promise.&lt;JSON&gt;</code>
-    * [.getSpecString(did)](#module_miot/service/spec.getSpecString) ⇒ <code>Promise.&lt;JSON&gt;</code>
+    * [.getPropertiesValue(params)](#module_miot/service/spec.getPropertiesValue) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
+    * [.setPropertiesValue(params)](#module_miot/service/spec.setPropertiesValue) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
+    * [.doAction(params)](#module_miot/service/spec.doAction) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
+    * [.getSpecString(did)](#module_miot/service/spec.getSpecString) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
     * [.getCurrentSpecValue(did)](#module_miot/service/spec.getCurrentSpecValue) ⇒
 
 <a name="module_miot/service/spec.getPropertiesValue"></a>
 
-### miot/service/spec.getPropertiesValue(params) ⇒ <code>Promise.&lt;JSON&gt;</code>
+### miot/service/spec.getPropertiesValue(params) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
 请求获取设备的属性值； 由于是发起网络请求，数据的正确性可以通过抓包来查看；
 只要网络请求成功会代码会执行到then（与具体是否获取到设备属性值无关）， 网络请求失败则会执行到catch
 code 具体表示什么意思可以查看： https://iot.mi.com/new/doc/05-米家扩展程序开发指南/05-功能接口/06-MIOT-Spec.html
 
 **Kind**: static method of [<code>miot/service/spec</code>](#module_miot/service/spec)  
-**Returns**: <code>Promise.&lt;JSON&gt;</code> - 成功时分两种情况：
+**Returns**: <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code> - 成功时分两种情况：
 获取设备属性成功时： [{"did":"xxx","siid":x,"piid":x,"code":0，value: xxx },……]
 获取设备属性失败时： [{"did":"xxx","siid":x,"piid":x,"code":xxx},……]
 失败时：{code:xxx, message:xxx}  
@@ -44,13 +45,13 @@ code 具体表示什么意思可以查看： https://iot.mi.com/new/doc/05-米�
 
 <a name="module_miot/service/spec.setPropertiesValue"></a>
 
-### miot/service/spec.setPropertiesValue(params) ⇒ <code>Promise.&lt;JSON&gt;</code>
+### miot/service/spec.setPropertiesValue(params) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
 请求设置设备的属性值，由于是发起网络请求，数据的正确性可以通过抓包来查看；
 只要网络请求成功会代码会执行到then（与具体是否获取到设备属性值无关）， 网络请求失败则会执行到catch
 code 具体表示什么意思可以查看： https://iot.mi.com/new/doc/05-米家扩展程序开发指南/05-功能接口/06-MIOT-Spec.html
 
 **Kind**: static method of [<code>miot/service/spec</code>](#module_miot/service/spec)  
-**Returns**: <code>Promise.&lt;JSON&gt;</code> - 成功时分两种情况：
+**Returns**: <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code> - 成功时分两种情况：
 设置设备属性成功时：  [{"did":"xxx","siid":x,"piid":x,"code":0 },……]
 设置设备属性失败时：  [{"did":"xxx","siid":x,"piid":x,"code":xxx },……]
 失败时：{code:xxx, message:xxx}  
@@ -61,13 +62,13 @@ code 具体表示什么意思可以查看： https://iot.mi.com/new/doc/05-米�
 
 <a name="module_miot/service/spec.doAction"></a>
 
-### miot/service/spec.doAction(params) ⇒ <code>Promise.&lt;JSON&gt;</code>
+### miot/service/spec.doAction(params) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
 请求调用设备的方法,由于是发起网络请求，数据的正确性可以通过抓包来查看；
 只要网络请求成功会代码会执行到then（与具体是否获取到设备属性值无关）， 网络请求失败则会执行到catch
 code 具体表示什么意思可以查看： https://iot.mi.com/new/doc/05-米家扩展程序开发指南/05-功能接口/06-MIOT-Spec.html
 
 **Kind**: static method of [<code>miot/service/spec</code>](#module_miot/service/spec)  
-**Returns**: <code>Promise.&lt;JSON&gt;</code> - 成功时分两种情况：
+**Returns**: <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code> - 成功时分两种情况：
 方法执行成功时：  {"did":"xxx","siid":x,"piid":x,"code":0 }
 方法执行失败时：  {"did":"xxx","siid":x,"piid":x,"code":xxx }
 失败时：{code:xxx, message:xxx}  
@@ -78,12 +79,12 @@ code 具体表示什么意思可以查看： https://iot.mi.com/new/doc/05-米�
 
 <a name="module_miot/service/spec.getSpecString"></a>
 
-### miot/service/spec.getSpecString(did) ⇒ <code>Promise.&lt;JSON&gt;</code>
+### miot/service/spec.getSpecString(did) ⇒ <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code>
 获取设备的spec详情, 由于是发起网络请求，数据的正确性可以通过抓包来查看；
 只要网络请求成功会代码会执行到then（与具体是否获取到设备属性值无关）， 网络请求失败则会执行到catch
 
 **Kind**: static method of [<code>miot/service/spec</code>](#module_miot/service/spec)  
-**Returns**: <code>Promise.&lt;JSON&gt;</code> - 设备的Spec属性详情
+**Returns**: <code>[ &#x27;Promise&#x27; ].&lt;JSON&gt;</code> - 设备的Spec属性详情
 方法执行成功时：直接返回设备具体内容，json结构字符串
 失败时：{code:xxx, message:xxx}  
 
