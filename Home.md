@@ -7,11 +7,11 @@
 
 支持iOS & Android
 
-###  示例代码 
+###  示例代码
 
 `miot-plugin-sdk/projects` 目录中包含一系列示例代码，开发者可作为参考：
 
-- 蓝牙设备示例程序，SDK 目录中 com.xiaomi.bledemo 
+- 蓝牙设备示例程序，SDK 目录中 com.xiaomi.bledemo
 - 一个涵盖了所有SDK功能的引导Demo程序 com.xiaomi.demo 目录
 
 ### 开发环境
@@ -36,17 +36,14 @@
 
 ```
 
-    1, 安装 node, 版本9.0+ 
+    1, 安装 node, 版本9.0+
 
     2, 下载开发环境, 执行 git clone git@github.com:MiEcosystem/miot-plugin-sdk.git
 
     3, 进入开发环境, 安装ReactNative基础库, 在根目录下执行 npm install
 
-    注意, 项目中如果需要使用第三方库(仅限于纯js实现), 请进入项目目录(如 projects/com.xiaomi.demo), 
+    注意, 项目中如果需要使用第三方库(仅限于纯js实现), 请进入项目目录(如 projects/com.xiaomi.demo),
     执行 npm install --save xxxx, 否则在打包发布时将因为找不到第三方库而失败
-    
-    推荐使用[Docker](https://www.docker.com)的linux容器作为独立的开发环境
-
  ```
 
 2. 命令介绍
@@ -54,12 +51,11 @@
    ```
    创建项目
     npm run create -- --models xxx.xxx.x1|xxx.xxx.x2 xxx.yyy.zzz
-        注: xxx.xxx.x1~2为项目注册的model 
+        注: xxx.xxx.x1~2为项目注册的model
             xxx.yyy.zzz 为项目路径名
-    
+
     启动调试
     npm start
-        注： Docker下需要将端口（缺省为8081）映射出去，例如 docker run -p 8081:8081 -it ...
     
     发布项目
     npm run publish xxx.yyy.zzz
