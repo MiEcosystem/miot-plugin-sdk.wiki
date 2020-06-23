@@ -14,7 +14,7 @@
 	*	[蓝牙锁模块(Bluetooth Lock)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/03-蓝牙锁模块)
 	*	[蓝牙服务-特征模块(CoreBluetooth)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/05-蓝牙服务-特征模块)
 	* [经典蓝牙模块(ClassicBluetooth)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/04-经典蓝牙模块)
-        * [ble直连spec(ble spec)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/06-ble直连spec)
+  * [ble直连spec(ble spec)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/06-ble直连spec)
 * [原生模块(Host)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-原生模块)
 	* [音频(Audio)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/02-音频模块)
 	* [加解密(Crypto)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/03-加密模块)
