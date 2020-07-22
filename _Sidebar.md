@@ -5,6 +5,7 @@
 * [自动化配置(Scene Guide)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/09-自动化配置)
 * [系统资源(Resources)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/10-系统资源)
 * [常见问题(FAQ)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/11-常见问题)
+* [后台服务接口错误码对照表](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/%E7%B1%B3%E5%AE%B6%E5%90%8E%E5%8F%B0%E6%9C%8D%E5%8A%A1%E6%8E%A5%E5%8F%A3%E9%94%99%E8%AF%AF%E7%A0%81%E5%AF%B9%E7%85%A7%E8%A1%A8)
 ## API文档
 * [设备管理(Device Control)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-设备管理入口模块)
 	* [基础插件设备(Basic Device)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/02-基础插件设备模块)
