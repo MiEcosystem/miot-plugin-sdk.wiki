@@ -1,4 +1,4 @@
-后台开发服务接口错误码对照表如下：
+后台开发服务接口常见错误码：
 
 -705001000: "generic internal error"
 -706012000: "generic internal error"
