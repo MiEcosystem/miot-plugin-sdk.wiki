@@ -42,7 +42,6 @@
 	* [扫码](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/08-手机扫码模块)
 	* [震动](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/09-手机震动模块)
 	* [手机权限](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/10-手机权限模块)
-* UI
 * [常用UI组件(UI)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-常用UI组件)
 	* [列表控件(ListItem)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/02-列表控件)
 	* [通用设置(CommonSetting)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/03-通用设置)
