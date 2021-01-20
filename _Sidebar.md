@@ -33,7 +33,6 @@
 	* [房间(Room)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/08-房间模块)
 	* [账户(Account)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/09-账户模块)
 * [手机系统能力(System)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-手机系统模块)
-	* [系统定位](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-手机系统定位模块)
 	* [手机电量](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/02-手机电量模块)
 	* [加速计](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/03-手机加速模块)
 	* [系统定位](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/04-手机系统定位模块)
