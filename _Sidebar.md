@@ -45,6 +45,7 @@
 	* [摇一摇](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/11-手机摇一摇模块)
 	* [网络信息](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/12-手机网络模块)
 	* [音量](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/13-手机音量模块)
+	* [NFC](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/14-nfc)
 * [常用UI组件(UI)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/01-常用UI组件)
 	* [列表控件(ListItem)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/02-列表控件)
 	* [通用设置(CommonSetting)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/03-通用设置)
