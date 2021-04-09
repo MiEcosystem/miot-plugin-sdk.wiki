@@ -16,7 +16,7 @@
 
 ### 开发环境
 
-1. [React Native](https://facebook.github.io/react-native/)（以下简称RN）: RN 的安装过程参见该项目主页。**注意** 目前米家客户端中内置的 RN 引擎版本为 **0.54.1**。
+1. [React Native](https://facebook.github.io/react-native/)（以下简称RN）: RN 的安装过程参见该项目主页。**注意** 目前米家客户端中内置的 RN 引擎版本为 **0.61**。
 
 2. miot-plugin-sdk:  SDK可以通过 [Github项目主页](https://github.com/MiEcosystem/miot-plugin-sdk) 下载。
 
@@ -36,7 +36,7 @@
 
 ```
 
-    1, 安装 node, 版本9.0+
+    1, 安装 node, 版本12.0+
 
     2, 下载开发环境, 执行 git clone git@github.com:MiEcosystem/miot-plugin-sdk.git
 
