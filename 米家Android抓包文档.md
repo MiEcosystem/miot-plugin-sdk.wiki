@@ -67,7 +67,7 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 *|*<img src="https://user-images.githubusercontent.com/85099657/121144784-e5aacb00-c870-11eb-9706-bc835a6fc4cb.png" alt="img" style="zoom:67%;" title="3.1 加密后的数据" />
 
-Android米家APP需要使用在firm上下载的APPhttp://d.7short.com/MiHomeForAndroid(密码:keliyuan)
+Android米家APP需要使用在firm上下载的APP:http://d.7short.com/MiHomeForAndroid(密码:keliyuan)
 
 登录开发者账号，在“我的”->“开发者选项”->“开发者模式”->“其他设置”中打开“是否强制使用明文传输数据”即可。
 
