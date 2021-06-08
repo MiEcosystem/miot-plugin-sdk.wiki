@@ -76,7 +76,7 @@ Android米家APP需要使用在firm上下载的APPhttp://d.7short.com/MiHomeForA
 
 登录开发者账号，在“我的”->“开发者选项”->“开发者模式”->“其他设置”中打开“是否强制使用明文传输数据”即可。
 
-*|*<img src="https://user-images.githubusercontent.com/85099657/121144787-e6dbf800-c870-11eb-9686-a4623d86a96e.png" alt="img" width="50%" height="70%" />*|*<img src="https://user-images.githubusercontent.com/85099657/121144793-e7748e80-c870-11eb-8f73-eee6f3af1a7b.png" alt="img" width="50%" height="70%" title="3.2 开启抓包模式"/>
+*|*<img src="https://user-images.githubusercontent.com/85099657/121144787-e6dbf800-c870-11eb-9686-a4623d86a96e.png" alt="img" width="40%" height="60%" />*|*<img src="https://user-images.githubusercontent.com/85099657/121144793-e7748e80-c870-11eb-8f73-eee6f3af1a7b.png" alt="img" width="40%" height="60%" title="3.2 开启抓包模式"/>
 
 
 打开开关后在某些情况下可能还是无法看到明文数据，退出APP重进一次即可。
