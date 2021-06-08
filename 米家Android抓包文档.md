@@ -49,7 +49,7 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 3、打开手机浏览器，输入地址: chls.pro/ssl，下载证书。
 
-*|*<img src="https://user-images.githubusercontent.com/85099657/121144761-dfb4ea00-c870-11eb-8881-9c7421989aaf.png" alt="img" style="zoom: 33%;" "title1.2.5 下载证书" />
+<img src="https://user-images.githubusercontent.com/85099657/121144761-dfb4ea00-c870-11eb-8881-9c7421989aaf.png" alt="img" style="zoom: 33%;" "title1.2.5 下载证书" />
 
 ### 2、安装证书
 
