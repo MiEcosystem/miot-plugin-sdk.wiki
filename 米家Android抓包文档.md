@@ -81,7 +81,7 @@ Android米家APP需要使用在firm上下载的APPhttp://d.7short.com/MiHomeForA
 
 打开开关后在某些情况下可能还是无法看到明文数据，退出APP重进一次即可。
 
-米家APP的所有网络请求都在https://api.io.mi.com/app下，其中插件请求的接口大部分都在v2下。
+米家APP的所有网络请求都在`https://api.io.mi.com/app`下，其中插件请求的接口大部分都在v2下。
 
 *|*<img src="https://user-images.githubusercontent.com/85099657/121144802-e93e5200-c870-11eb-9e41-039a05eea93d.png" alt="img" style="zoom: 67%;" title="3.3 米家APP的请求地址"/>
 
