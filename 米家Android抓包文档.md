@@ -25,11 +25,7 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 <img src="https://user-images.githubusercontent.com/85099657/121143839-0aeb0980-c870-11eb-8cd8-fa3d79701eca.png" alt="img2" title="1.1.2 选择路径" style="zoom: 67%;" />
 
-
-
 <img src="https://user-images.githubusercontent.com/85099657/121143846-0cb4cd00-c870-11eb-939a-f1952cf31ee0.png" alt="img" title="1.1.3 证书" style="zoom:67%;" />
-
-
 
 将证书手动传输到手机即可。
 
@@ -40,16 +36,14 @@ Help->SSL Proxying->Save Charles Root Certificate...
 <img src="https://user-images.githubusercontent.com/85099657/121143885-12121780-c870-11eb-9b16-be353c4d378e.png" alt="img" title="1.2.1下载证书" style="zoom:67%;" />
 
 
-
 会弹出如下窗口
 
 <img src="https://user-images.githubusercontent.com/85099657/121143894-150d0800-c870-11eb-9dd6-a610a1d853a6.png" alt="img" title="1.2.2 IP和端口" style="zoom:50%;" />
 
 
-
 2、设置手机Wifi代理，主机名填上图中的ip部分10.224.206.28，端口也是，此处填8888。
 
-<img src="https://user-images.githubusercontent.com/85099657/121144742-dcb9f980-c870-11eb-8915-1c8f1e6bcafd.png" alt="img" style="zoom:33%;" title="1.2.3 设置wifi代理" />
+<img src="https://user-images.githubusercontent.com/85099657/121144742-dcb9f980-c870-11eb-8915-1c8f1e6bcafd.png" alt="img" style="zoom:10%;" title="1.2.3 设置wifi代理" />
 
 
 设置好随便进行一次网络请求，后Charles会弹出提示框，点击Allow。
