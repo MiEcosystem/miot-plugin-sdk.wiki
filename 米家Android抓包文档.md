@@ -43,7 +43,7 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 会弹出如下窗口
 
-<img src="https://user-images.githubusercontent.com/85099657/121143894-150d0800-c870-11eb-9dd6-a610a1d853a6.png" alt="img" title="1.2.2 IP和端口" style="zoom:67%;" />
+<img src="https://user-images.githubusercontent.com/85099657/121143894-150d0800-c870-11eb-9dd6-a610a1d853a6.png" alt="img" title="1.2.2 IP和端口" style="zoom:50%;" />
 
 
 
