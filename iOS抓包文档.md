@@ -80,7 +80,7 @@ iOS米家APP抓包需要在http://d.7short.com/mijiadevelopment (密码:keliyuan
 
 打开开关后在某些情况下可能还是无法看到明文数据，退出APP重进一次即可。
 
-米家APP的所有网络请求都在https://api.io.mi.com/app下，其中插件请求的接口大部分都在v2下。
+米家APP的所有网络请求都在https://api.io.mi.com/app 下，其中插件请求的接口大部分都在v2下。
 
 <img src="https://user-images.githubusercontent.com/85099657/121151386-e21a4280-c876-11eb-94b5-08c52309772b.png" alt="img" style="zoom: 50%;" />
 
