@@ -43,7 +43,7 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 2、设置手机Wifi代理，主机名填上图中的ip部分10.224.206.28，端口也是，此处填8888。
 
-<img src="https://user-images.githubusercontent.com/85099657/121144742-dcb9f980-c870-11eb-8915-1c8f1e6bcafd.png" alt="img" style="zoom:10%;" title="1.2.3 设置wifi代理" />
+<img src="https://user-images.githubusercontent.com/85099657/121144742-dcb9f980-c870-11eb-8915-1c8f1e6bcafd.png" alt="img" title="1.2.3 设置wifi代理" style="zoom:10%;" />
 
 
 设置好随便进行一次网络请求，后Charles会弹出提示框，点击Allow。
