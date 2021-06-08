@@ -45,7 +45,6 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 <img src="https://user-images.githubusercontent.com/85099657/121144742-dcb9f980-c870-11eb-8915-1c8f1e6bcafd.png" alt="img" title="1.2.3 设置wifi代理" width="50%" height="70%" />
 
-
 设置好随便进行一次网络请求，后Charles会弹出提示框，点击Allow。
 
 *|*<img src="https://user-images.githubusercontent.com/85099657/121144753-ddeb2680-c870-11eb-86a4-c8de553b9579.png" alt="img" style="zoom:67%;" title="1.2.4 允许代理" />
@@ -64,7 +63,7 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 在“凭据用途”这个选项，选择"VPN和应用"即可。
 
-*|*<img src="https://user-images.githubusercontent.com/85099657/121144771-e3487100-c870-11eb-82c3-6376faa6d9f3.png" alt="img" style="zoom: 90%;" />*|*<img src="https://user-images.githubusercontent.com/85099657/121144775-e4799e00-c870-11eb-9479-77a13a609a28.png" alt="img" style="zoom:33%;" />
+*|*<img src="https://user-images.githubusercontent.com/85099657/121144771-e3487100-c870-11eb-82c3-6376faa6d9f3.png" alt="img" style="zoom: 90%;" />*|*<img src="https://user-images.githubusercontent.com/85099657/121144775-e4799e00-c870-11eb-9479-77a13a609a28.png" alt="img" width="50%" height="70%" />
 
 ### 3、打开抓包开关
 
