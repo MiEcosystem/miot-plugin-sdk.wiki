@@ -2,7 +2,7 @@
 
 1、请确保本地SDK版本在10052及以上，使用```Host.isPad```即可判断是否为Pad设备
 
-2、在Pad上请取消```Orientation.lockToXXX```API，否者会导致屏幕无法转动
+2、在Pad上请注意```Orientation.lockToXXX```API的使用，会导致屏幕无法转动
 
 3、Pad上所有的插件都是竖屏展示的，即使物理设备横屏了，插件的小窗依旧是竖屏的，所以开发者如果发现设备横屏后自己的插件UI有问题，请先自查一下是不是使用的了```Orientation.addOrientationListener```来适配横屏时的UI，从而导致在Pad上因看不到横屏效果而显示异常
 
