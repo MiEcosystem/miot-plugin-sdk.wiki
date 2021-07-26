@@ -14,7 +14,7 @@
 
 竖屏时↓
 
-<img src="https://user-images.githubusercontent.com/85099657/126947278-e5b98374-8984-4d3e-a174-fed348be663d.png" style="zoom: 25%;" />
+<img src="https://user-images.githubusercontent.com/85099657/126947278-e5b98374-8984-4d3e-a174-fed348be663d.png" style="zoom:25%;" />
 
 转屏后↓
 
