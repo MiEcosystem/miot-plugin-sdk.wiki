@@ -14,10 +14,10 @@
 
 竖屏时↓
 
-<img src="E:\ASLogCatScreen\pingxingshijie1.png" alt="pingxingshijie1" style="zoom: 25%;" />
+<img src="https://user-images.githubusercontent.com/85099657/126947278-e5b98374-8984-4d3e-a174-fed348be663d.png" style="zoom: 25%;" />
 
 转屏后↓
 
-<img src="E:\ASLogCatScreen\pingxingshijie2.png" alt="pingxingshijie2" style="zoom:25%;" />
+<img src="https://user-images.githubusercontent.com/85099657/126947278-e5b98374-8984-4d3e-a174-fed348be663d.png" style="zoom:25%;" />
 
 这是rom的问题，米家APP还未适配平行视界，请在手机“设置”->"应用"->“平行视界”中关闭米家APP的开关，就不会有这个问题了
