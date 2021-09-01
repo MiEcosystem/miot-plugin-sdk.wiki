@@ -6,6 +6,8 @@
 * [系统资源(Resources)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/09-系统资源)
 * [后台服务接口错误码对照表](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/%E7%B1%B3%E5%AE%B6%E5%90%8E%E5%8F%B0%E6%9C%8D%E5%8A%A1%E6%8E%A5%E5%8F%A3%E9%94%99%E8%AF%AF%E7%A0%81%E5%AF%B9%E7%85%A7%E8%A1%A8)
 * [常见问题(FAQ)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/06-常见问题)
+	* [深色模式适配](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/%E6%B7%B1%E8%89%B2%E6%A8%A1%E5%BC%8F%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+	* [Pad大屏适配](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/Pad%E5%A4%A7%E5%B1%8F%E9%80%82%E9%85%8D)
 * [Android抓包文档](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/%E7%B1%B3%E5%AE%B6Android%E6%8A%93%E5%8C%85%E6%96%87%E6%A1%A3)
 * [iOS抓包文档](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/iOS%E6%8A%93%E5%8C%85%E6%96%87%E6%A1%A3)
 ## API文档
