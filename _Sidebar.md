@@ -8,6 +8,7 @@
 * [常见问题(FAQ)](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/06-常见问题)
 	* [深色模式适配](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/%E6%B7%B1%E8%89%B2%E6%A8%A1%E5%BC%8F%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 	* [Pad大屏适配](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/Pad%E5%A4%A7%E5%B1%8F%E9%80%82%E9%85%8D)
+        * [Android隐私协议导出PDF字体断裂问题](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/Android%E9%9A%90%E7%A7%81- %E7%94%A8%E6%88%B7%E5%8D%8F%E8%AE%AE%E5%AF%BC%E5%87%BApdf%E5%AD%97%E4%BD%93%E6%88%AA%E6%96%AD%E9%97%AE%E9%A2%98)
 * [Android抓包文档](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/%E7%B1%B3%E5%AE%B6Android%E6%8A%93%E5%8C%85%E6%96%87%E6%A1%A3)
 * [iOS抓包文档](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/iOS%E6%8A%93%E5%8C%85%E6%96%87%E6%A1%A3)
 ## API文档
