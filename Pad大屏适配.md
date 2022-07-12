@@ -10,11 +10,22 @@
 
 ## 常见问题
 
-### 1、Android平板设备上转屏后插件退出到首页，APP界面异常
+### 1、为什么Pad上横屏后有些组件会滑不动
+
+这是因为插件的组件消耗掉了此次滑动事件，所以SDK无法再消耗。针对这种问题，SDK在10072上新增了一个方法
+
+```javascript
+Host.setPadScrollDealStrategy({strategy:xxx});
+```
+
+，具体使用方法可以看代码中的注释，开发者可以自定义滑动策略来解决这种问题。
+
+***
+
+## 2、Android平板设备上转屏后插件退出到首页，APP界面异常
 
 如果在Android上适配平板时发现以下现象
 
 <img src="https://user-images.githubusercontent.com/85099657/126947278-e5b98374-8984-4d3e-a174-fed348be663d.png" width="35%" height="35%" /> 横屏→ <img src="https://user-images.githubusercontent.com/85099657/126947297-bb48d5f7-040c-476b-ae29-7e03b1cb9b24.png" width="50%" height="50%"/>
-
 
 这是rom的问题，米家APP还未适配平行视界，请在手机“设置”->"应用"->“平行视界”中关闭米家APP的开关，就不会有这个问题了
