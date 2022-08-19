@@ -61,6 +61,10 @@ Help->SSL Proxying->Save Charles Root Certificate...
 
 <img src="https://user-images.githubusercontent.com/85099657/121144771-e3487100-c870-11eb-82c3-6376faa6d9f3.png" alt="img" style="zoom: 90%;" />*|*<img src="https://user-images.githubusercontent.com/85099657/121144775-e4799e00-c870-11eb-9479-77a13a609a28.png" alt="img" width="50%" height="70%" />
 
+注：因手机型号和系统版本差异，建议开发者们在设置中搜索关键词“证书”，然后将所有可以安装的选项都安装上，避免出现无效安装的情况
+
+<img src="https://user-images.githubusercontent.com/85099657/185611140-0765ba82-5361-4302-9282-b7c564f3011b.png" alt="img" style="zoom:70%;" title="安装证书" />
+
 ### 3、打开抓包开关
 
 经过上述步骤就已经可以在Charles上看到米家APP传输的数据了，不过是APP加密后的数据，要看到明文数据还得在APP中打开明文传输开关。
