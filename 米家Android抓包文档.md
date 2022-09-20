@@ -66,6 +66,7 @@ Help->SSL Proxying->Save Charles Root Certificate...
 <img src="https://user-images.githubusercontent.com/85099657/185611140-0765ba82-5361-4302-9282-b7c564f3011b.png" alt="img" style="zoom:70%;" title="安装证书" />
 
 证书安装好后还需要在设置中设置一样要抓的Host和Port，建议全都抓取，Proxy->SSL Proxying Settings->Include->Add，Host中输入"*"，Port可不填写
+
 <img src="https://user-images.githubusercontent.com/85099657/191192726-85b205a7-f022-4d4b-ae1c-35e8cf6c1777.png" alt="img" style="zoom:70%;" title="安装证书" />
 
 ### 3、打开抓包开关
