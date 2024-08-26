@@ -12,7 +12,7 @@
 
 -704010000: "generic unauthorized"
 
--704000000: "invalid param"
+-704002000: "invalid param"
 -704000000: "bad request"
 -704000001: "bad request body"
 -704001000: "timer only support mi device"
